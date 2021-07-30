@@ -27,7 +27,8 @@
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-## `Follows Table`
+
+## `Sharing Table`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -38,20 +39,18 @@
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 <ul>
-foreign keys are: `owner_id` <br>
-indexed at `owner_id` </ul>
+* foreign keys are: `owner_id` <br>
+* indexed at `owner_id` </ul>
 
 
-## `Sharing Table`
+## `Follower Table`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `follower_id`        | string    | not null, indexed, foreign_key |
-| `friends_id`           | string    | not null, indexed, foreign_key |
-| `password_digest` | string    | not null                  |
-| `session_token`   | string    | not null, indexed, unique |
+| `followed_id`           | string    |  not null, indexed, foreign_key|
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 <ul>
-foreign keys are: `follower_id, friends_id` <br>
-indexed at `follower_id, friends_id` </ul>
+* foreign keys are: `follower_id, followed_id` <br>
+* indexed at `followed_id, follower_id` </ul>
