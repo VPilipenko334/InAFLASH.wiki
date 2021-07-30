@@ -1,4 +1,4 @@
-## Front-End Routes for InAFlash 
+## Frontend Routes for InAFlash
 
 * `/`
   * `HomePage`
