@@ -25,7 +25,7 @@
                  title: "Swimming Pool",
                  description: "Picture of a Swimming Pool that I took",
                  userId: 3,
-                 pictureUrl: "galleries/photos/swimming_pool.png",
+                 picture: "galleries/photos/swimming_pool.png",
                  likes: 13, 
                  public: true, 
                  galleryId: 1,
@@ -35,24 +35,11 @@
                  title: "Spaceship",
                  description: "A photo of a spaceship",
                  userId: 1,
-                 pictureUrl: "galleries/photos/spaceship.png",
+                 picture: "galleries/photos/spaceship.png",
                  likes: 20,
                  public: false, 
                  },  
               },
-
-     follows:{
-
-              1:{
-                 id: 3,
-                 followerId: 13,
-                 followeeId: 3,
-                },
-              2:{
-                 id: 4,
-                 followerId: 0,
-                 followeeId: 10,
-                },
 
    galleries:{
 
@@ -72,6 +59,19 @@
                 },  
              },
           },
+
+  followers:{
+
+              1:{
+                 id: 3,
+                 followerId: 13,
+                 followedId: 3,
+                },
+              2:{
+                 id: 4,
+                 followerId: 0,
+                 followedId: 10,
+                },
 
   session:{
            currentUserId: 1
