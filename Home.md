@@ -4,6 +4,6 @@ Welcome to the InAFLASH wiki!
 
 [MVP List](https://github.com/VPilipenko334/InAFLASH/wiki/MVP-List)  <br>
 [Schema](https://github.com/VPilipenko334/InAFLASH/wiki/Schema)  <br>
-[Frontend Routes](https://github.com/VPilipenko334/InAFLASH/wiki/Routes)  <br>
+[Frontend Routes](https://github.com/VPilipenko334/InAFLASH/wiki/Frontend-Routes)  <br>
 [Sample State](https://github.com/VPilipenko334/InAFLASH/wiki/Sample-State)  <br>
-[Backend Routes](https://github.com/VPilipenko334/InAFLASH/wiki/Frontend-Routes-and-Components)  <br>
+[Backend Routes](https://github.com/VPilipenko334/InAFLASH/wiki/Backend-Routes)  <br>
