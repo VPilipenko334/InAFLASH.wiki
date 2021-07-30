@@ -1,7 +1,5 @@
 Welcome to the InAFLASH wiki!
 
-Welcome to the 500px wiki!
-
 [Fullstack Heroku Link (not functional yet)](https://github.com/VPilipenko334/500px/wiki)
 
 [MVP List](https://github.com/VPilipenko334/InAFLASH/wiki/MVP-List)  <br>
