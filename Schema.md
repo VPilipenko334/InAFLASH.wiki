@@ -27,8 +27,22 @@
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-
 ## `Follows Table`
+| **column name**     | **data type** | **details**                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `photo_title`        | string    | not null, foreign_key |
+| `description`           | text    |  |
+| `public or private` | boolean    | not null, true or false                 |
+| `owner_id`   | integer   | not null, indexed, unique,foreign_key |
+| `created_at`     | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+<ul>
+foreign keys are: `owner_id` <br>
+indexed at `owner_id` </ul>
+
+
+## `Sharing Table`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
