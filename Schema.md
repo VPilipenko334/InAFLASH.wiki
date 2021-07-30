@@ -1,6 +1,4 @@
-## Database Schema for InAFLASH: <br> <br>
-* InaFlash will have a Users table, Photos table, Follows table, Sharing Table, Likes table, and a join table for Sharing and Photos.
-
+## Database Schema for InAFLASH: <br>
 ## `Users Table`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
@@ -26,7 +24,7 @@
 | `user_id`   | integer    | not null, indexed, foreign_key |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-
+* index/ foreign_key at `user_id`
 
 ## `Sharing Table`
 | **column name**     | **data type** | **details**                   |
@@ -38,7 +36,6 @@
 | `owner_id`   | integer   | not null, indexed, unique,foreign_key |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-<ul>
 * foreign keys are: `owner_id` <br>
 * indexed at `owner_id` </ul>
 
@@ -51,6 +48,16 @@
 | `followed_id`           | string    |  not null, indexed, foreign_key|
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-<ul>
 * foreign keys are: `follower_id, followed_id` <br>
 * indexed at `followed_id, follower_id` </ul>
+
+## `Likes Table`
+| **column name**     | **data type** | **details**                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `liker_id`        | string    | not null, indexed, foreign_key |
+| `liked_photo_id`           | string    |  not null, indexed, foreign_key|
+| `created_at`     | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+* foreign keys are: `liker_id, liked_photo_id` <br>
+* indexed at `liker_id, liked_photo_id` </ul>
