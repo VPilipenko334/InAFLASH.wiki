@@ -17,8 +17,8 @@ Backend Routes
 * `DELETE /api/pictures/:id` - delete a picture
 
 ### Followers
-* `POST /api/users/:user_id/follows` -follows a user 
-* `DELETE /api/followers/:d` -unfollowing a user 
+* `POST /api/users/follows` -follows a user 
+* `DELETE /api/followers` -unfollowing a user 
 
 ### Likes
 * `GET /api/users/:user_id/likes` -returns all the photo that the user has liked
