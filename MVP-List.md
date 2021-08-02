@@ -12,18 +12,18 @@ InAFLASH is a 500px clone, which is an application used by photographers to uplo
 6. Create a demo user login.
 </ol>
 
-##  3. User Profile/ Home (1 day)
-<ol>
-1. Users will have a profile that can be viewed <br>
-2. Home profile will give information about the user such as their name, email, and username.<br>
-
-</ol>
-
-##  4. Picture Sharing (2 days)
+##  3. Picture Sharing (2 days)
 <ol>
 1. Users will be able to upload/ share a photo<br>
 2. Users will be able to see other user's photos<br>
 3. Users that are logged in can upload, edit or delete their photo uploads.<br>
+</ol>
+
+##  4. User Profile/ Home (1 day)
+<ol>
+1. Users will have a profile that can be viewed <br>
+2. Home profile will give information about the user such as their name, email, and username.<br>
+
 </ol>
 
 ##  5. User follows/ followers (2 days)
