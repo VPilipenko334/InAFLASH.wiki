@@ -16,14 +16,6 @@ Backend Routes
 * `PATCH /api/pictures/:id` -edit a picture
 * `DELETE /api/pictures/:id` - delete a picture
 
-
-### Galleries
-* `GET /api/galleries` - shows all shared galleries 
-* `GET /api/galleries/:id` -return a specific gallery 
-* `PATCH /api/galleries/:id` -edit gallery information
-* `DELETE /api/galleries/:id` - delete a gallery 
-
-
 ### Followers
 * `POST /api/users/:user_id/follows` -follows a user 
 * `DELETE /api/followers/:d` -unfollowing a user 
