@@ -4,11 +4,11 @@
   * `HomePage`
 
 ### Sign Up 
-* `/Sign Up`
-  * `Sign Up Form`
+* `/Signup`
+  * `SignUpForm`
 
 ### Log In 
-* `/users/:userId`
+* `/users/`
   * `ProfileComponent`
   * `PostIndex`
     * `PostIndexItem` 
@@ -18,9 +18,9 @@
   * `PostPictureForm`
 
 ### Show Posts
-* `posts/:postId`
+* `posts/`
   * `PostShow`
 
 ### Edit Posts
-* `/post/:postId/edit`
+* `/post/edit`
   * `PostEditForm`
