@@ -58,7 +58,6 @@
                 owerId: 1,
                 },  
              },
-          },
 
   followers:{
 
@@ -81,6 +80,7 @@
            login: ["Something went wrong!"],
            upload: ["Your upload failed! Please try uploading again."]
           }
+     }
 }
 
 ```
