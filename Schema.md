@@ -18,26 +18,13 @@
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `photo privacy`        | boolean    | not null, indexed, unique |
+| `photo privacy`        | boolean    | not null |
 | `title`           | string    | not null, indexed, unique |
 | `description` | text    | not null                  |
 | `user_id`   | integer    | not null, indexed, foreign_key |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index/ foreign_key at `user_id`
-
-## `Sharing Table`
-| **column name**     | **data type** | **details**                   |
-|-----------------|-----------|---------------------------|
-| `id`              | integer   | not null, primary key     |
-| `photo_title`        | string    | not null, foreign_key |
-| `description`           | text    |  |
-| `public or private` | boolean    | not null, true or false                 |
-| `owner_id`   | integer   | not null, indexed, unique,foreign_key |
-| `created_at`     | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
-* foreign keys are: `owner_id` <br>
-* indexed at `owner_id` </ul>
 
 
 ## `Follower Table`
